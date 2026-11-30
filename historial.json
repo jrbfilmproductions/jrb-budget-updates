@@ -1,6 +1,21 @@
 {
   "historial": [
     {
+      "id": "JRB-2026-042",
+      "cliente": "saro",
+      "fecha": "30\/11\/2026 19:44",
+      "gramos": 241,
+      "horas": 33.29999923706055,
+      "total": 50.22157287597656,
+      "regalo": false,
+      "beneficio": 14.080814361572266,
+      "pdfUri": "",
+      "estado": "Pendiente",
+      "esFactura": false,
+      "numeroFactura": "",
+      "fechaFactura": ""
+    },
+    {
       "id": "JRB-2026-040",
       "cliente": "pepe",
       "fecha": "27\/11\/2026 13:48",
